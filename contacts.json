@@ -1,0 +1,14 @@
+{
+  "contacts": [
+    {
+      "name": "John Doe",
+      "phone": "0612345678",
+      "email": "john@example.com"
+    },
+    {
+      "name": "Alice Smith",
+      "phone": "0622334455",
+      "email": "alice@example.com"
+    }
+  ]
+}
